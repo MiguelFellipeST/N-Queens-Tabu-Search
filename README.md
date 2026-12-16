@@ -1,5 +1,11 @@
 # N-Rainhas com Busca Tabu (Tabu Search) - Inteligência Artificial
 
+> 🇺🇸 **English summary**
+>
+> **N-Queens with Tabu Search** solves the N-Queens problem with the Tabu Search metaheuristic, built for the Artificial Intelligence course. It uses a permutation representation, a tabu list with an aspiration criterion, long-term memory to escape local minima and O(1) incremental evaluation, which cuts each iteration from O(n³) to O(n²). It has a terminal version with a report and convergence plot, and a pygame board with custom sprites.
+>
+> **Tech:** Python · Matplotlib · Pygame
+
 ## Descrição do Projeto
 Este documento apresenta o trabalho desenvolvido na disciplina de **Inteligência Artificial**, feito por Miguel Fellipe de Souza Teixeira, como parte do curso de Engenharia de Computação do Instituto Federal de Minas Gerais - Campus Bambuí (IFMG-Bambuí).
 
